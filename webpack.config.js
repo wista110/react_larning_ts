@@ -33,7 +33,7 @@ module.exports = {
                 directory: path.join(__dirname, 'dist')
             },
             {
-                directory: path.join(__dirname, 'publid'),
+                directory: path.join(__dirname, 'public'),
                 publicPath: '/'
             },
         ],
